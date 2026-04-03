@@ -61,7 +61,7 @@ Again the `docker run`command for MySQL on the left, on the right we add to the 
 
 You may have noticed that there is no `network` defined, Docker Compose will automatically create a network for us. Also `network-alias` is not required for MySQL, every service automatically has a unique network name based on its service name, the todo container can connect to the mysql container with its name `mysql`.
 
-There is a sample [docker-compose.yaml](../app/docker-compose.yaml){:target="_blank"} in the `app` directory. It will be used when you start the workload with
+There is a sample `docker-compose.yaml` in the `app` directory. It will be used when you start the workload with
 
 ```
 docker compose up
