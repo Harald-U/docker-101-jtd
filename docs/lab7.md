@@ -86,6 +86,6 @@ And here is a useful tool, specifically for Linux users since there is no graphi
 
 You can find more information about it [here](https://github.com/jesseduffield/lazydocker/blob/master/README.md){:target="_blank"}.
 
-<img src="{{ site.baseurl }}/assets/images/Lazydocker.png" alt="Lazydocker" width="400">
+<img src="{{ site.baseurl }}/assets/images/Lazydocker.png" alt="Lazydocker" width="700">
 
 There are other, similar tools, e.g. [Portainer](https://github.com/portainer/portainer){:target="_blank"}.

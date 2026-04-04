@@ -37,7 +37,7 @@ Instead of using several docker commands we can use docker-compose and a single 
 
 The following picture compares a `docker run` command for the ToDo app on the left with a `docker-compose.yaml` file on the right:
 
-<img src="{{ site.baseurl }}/assets/images/docker-compose1.png" alt="Comparison 1" width="400">
+<img src="{{ site.baseurl }}/assets/images/docker-compose1.png" alt="Comparison 1" width="600">
 
 * A container in Docker Compose is called a service, hence the yaml file must begin with the `services:` statement.
 * The service name `todo`(2) is equivalent to the `--name` tag (1) in `docker run`, it will provide a name for the running container *.
@@ -51,7 +51,7 @@ Now we will add the MySQL container.
 
 Again the `docker run`command for MySQL on the left, on the right we add to the `docker-compose.yaml`:
 
-<img src="{{ site.baseurl }}/assets/images/docker-compose2.png" alt="Comparison 2" width="400">
+<img src="{{ site.baseurl }}/assets/images/docker-compose2.png" alt="Comparison 2" width="600">
 
 * `--name` tag (1) will become the name of the service `mysql` (2)
 * environment definitions (3) into `environment:` section (4)
