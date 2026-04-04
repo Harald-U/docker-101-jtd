@@ -96,7 +96,7 @@ As mentioned, we are going to use a named volume. Think of a named volume as sim
 
 4. Once the container starts up, open the app and add a few items to your todo list.
 
-    ![Items added to todo list](images/todo-app2.png)
+   <img src="{{ site.baseurl }}/assets/images/todo-app2.png" alt="Items added to todo list" width="400">
 
 5. Remove the container for the todo app. 
 

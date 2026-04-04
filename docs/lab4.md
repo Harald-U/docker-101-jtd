@@ -18,7 +18,7 @@ Up to this point, we have been working with single container apps. We now want t
 
 And there are more reasons. So, we will update our application to work like this:
 
-![Todo App connected to MySQL container](images/multi-app-architecture.png)
+<img src="{{ site.baseurl }}/assets/images/multi-app-architecture.png" alt="Todo App connected to MySQL container" width="400">
 
 ## Container Networking
 
